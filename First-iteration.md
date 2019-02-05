@@ -1,0 +1,1 @@
+The game achieves its basic functions and has little to no bugs
